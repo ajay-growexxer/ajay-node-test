@@ -1,0 +1,20 @@
+[
+    {
+        "id": "jGteu01n",
+        "name": "user 2",
+        "email": "user@yopmail.com",
+        "password": "$2a$12$0U3GeZYecV1hrbYIrY.oNuqdBH1oeSh980EZeOBJuOTlTRqQaddo6",
+        "role": "user",
+        "createdAt": "2025-08-03T18:53:50.262Z",
+        "updatedAt": "2025-08-03T19:45:37.968Z"
+    },
+    {
+        "id": "1MiiRa1h",
+        "name": "admin",
+        "email": "admin@yopmail.com",
+        "password": "$2a$12$sc6G/./HW64S.Ifd5bj2O.pGdSz5IszH3.sAbYYXPh6FRs1/hhvDu",
+        "role": "admin",
+        "createdAt": "2025-08-03T18:54:25.457Z",
+        "updatedAt": "2025-08-03T18:54:25.457Z"
+    }
+]
